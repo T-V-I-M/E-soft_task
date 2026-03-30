@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Домик</title>
+<style>
+  body {
+    background: #e0f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .house {
+    position: relative;
+    width: 200px;
+  }
+
+  .base {
+    width: 200px;
+    height: 150px;
+    background: #c5c5c5;
+    position: relative;
+    border-spacing: 1px;
+  }
+
+   tr {
+    background: #b73c3c;
+  }
+
+  .roof {
+    width: 0;
+    height: 0;
+    border-left: 100px solid transparent;
+    border-right: 100px solid transparent;
+    border-bottom: 80px solid #6b6665;
+    position: absolute;
+    top: -80px;
+    left: 0;
+  }
+
+  .window {
+    width: 50px;
+    height: 50px;
+    background: #81d4fa;
+    border-radius: 50%;
+    position: absolute;
+    top: 47px;
+    left: 72px;
+    border: 3px solid #ffffff;
+  }
+
+  .chimney {
+    width: 30px;
+    height: 60px;
+    background: #c5c5c5;
+    position: absolute;
+    top: -90px;
+    left: 130px;
+    border-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+
+<div class="house">
+  <div >
+    <table class="chimney">
+        <tr><td></td><td></td></tr>
+        <tr><td></td><td></td></tr>
+        <tr><td></td><td></td></tr>
+        <tr><td></td><td></td></tr>
+    </table>
+  </div>  
+  <div class="roof"></div>
+  <div>
+    <table class="base">
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+    <div class="window"></div>
+  </div>
+</div>
+
+</body>
+</html>
